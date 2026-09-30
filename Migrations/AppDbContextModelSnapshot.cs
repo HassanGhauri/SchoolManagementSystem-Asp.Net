@@ -4,6 +4,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using SchoolManagementSystem.Api.Data;
+using SchoolManagementSystem.Api.Models;
 
 #nullable disable
 
@@ -18,6 +19,48 @@ namespace SchoolManagementSystem.Api.Migrations
             modelBuilder
                 .HasAnnotation("ProductVersion", "8.0.0")
                 .HasAnnotation("Relational:MaxIdentifierLength", 64);
+
+            modelBuilder.Entity("SchoolManagementSystem.Api.Models.Attendance", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<DateOnly>("AttendanceDate")
+                        .HasColumnType("date");
+
+                    b.Property<int>("ClassId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTimeOffset>("MarkedAt")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("MarkedByUserId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Note")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<AttendanceStatus>("Status")
+                        .HasConversion<string>()
+                        .HasMaxLength(20)
+                        .HasColumnType("varchar(20)");
+
+                    b.Property<int>("StudentId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ClassId", "StudentId", "AttendanceDate")
+                        .IsUnique();
+
+                    b.HasIndex("MarkedByUserId");
+
+                    b.HasIndex("StudentId", "AttendanceDate");
+
+                    b.ToTable("Attendances");
+                });
 
             modelBuilder.Entity("SchoolManagementSystem.Api.Models.Class", b =>
                 {
@@ -152,6 +195,31 @@ namespace SchoolManagementSystem.Api.Migrations
                     b.Navigation("ClassTeacher");
                 });
 
+            modelBuilder.Entity("SchoolManagementSystem.Api.Models.Attendance", b =>
+                {
+                    b.HasOne("SchoolManagementSystem.Api.Models.Class", "Class")
+                        .WithMany("AttendanceRecords")
+                        .HasForeignKey("ClassId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("SchoolManagementSystem.Api.Models.User", null)
+                        .WithMany()
+                        .HasForeignKey("MarkedByUserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SchoolManagementSystem.Api.Models.User", "Student")
+                        .WithMany("AttendanceRecords")
+                        .HasForeignKey("StudentId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Class");
+
+                    b.Navigation("Student");
+                });
+
             modelBuilder.Entity("SchoolManagementSystem.Api.Models.ClassStudent", b =>
                 {
                     b.HasOne("SchoolManagementSystem.Api.Models.Class", "Class")
@@ -211,6 +279,8 @@ namespace SchoolManagementSystem.Api.Migrations
 
             modelBuilder.Entity("SchoolManagementSystem.Api.Models.Class", b =>
                 {
+                    b.Navigation("AttendanceRecords");
+
                     b.Navigation("AssignedTeachers");
 
                     b.Navigation("Students");
@@ -225,6 +295,8 @@ namespace SchoolManagementSystem.Api.Migrations
 
             modelBuilder.Entity("SchoolManagementSystem.Api.Models.User", b =>
                 {
+                    b.Navigation("AttendanceRecords");
+
                     b.Navigation("StudentClasses");
 
                     b.Navigation("TeachingClasses");

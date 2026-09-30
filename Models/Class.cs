@@ -23,5 +23,7 @@ namespace SchoolManagementSystem.Api.Models
         public ICollection<ClassTeacher> AssignedTeachers { get; set; } = new List<ClassTeacher>();
 
         public ICollection<ClassSubject> Subjects { get; set; } = new List<ClassSubject>();
+
+        public ICollection<Attendance> AttendanceRecords { get; set; } = new List<Attendance>();
     }
 }

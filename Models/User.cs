@@ -37,6 +37,8 @@ namespace SchoolManagementSystem.Api.Models
 
         public ICollection<ClassTeacher> TeachingClasses { get; set; } = new List<ClassTeacher>();
 
+        public ICollection<Attendance> AttendanceRecords { get; set; } = new List<Attendance>();
+
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 
     }

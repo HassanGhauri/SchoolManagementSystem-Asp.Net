@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Hassan\\Desktop\\Projects\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj": {}
+    "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Hassan\\Desktop\\Projects\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj": {
+    "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Hassan\\Desktop\\Projects\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
+        "projectUniqueName": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
         "projectName": "SchoolManagementSystem.Api",
-        "projectPath": "C:\\Users\\Hassan\\Desktop\\Projects\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
+        "projectPath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
         "packagesPath": "C:\\Users\\Hassan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Hassan\\Desktop\\Projects\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\obj\\",
+        "outputPath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Hassan\\AppData\\Roaming\\NuGet\\NuGet.Config"

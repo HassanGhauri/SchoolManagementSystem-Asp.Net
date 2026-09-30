@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "CWs1TjX9nKU=",
+  "dgSpecHash": "dTAzZdSoklM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Hassan\\Desktop\\Projects\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
+  "projectFilePath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Hassan\\.nuget\\packages\\dotnetenv\\3.2.0\\dotnetenv.3.2.0.nupkg.sha512",
     "C:\\Users\\Hassan\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
