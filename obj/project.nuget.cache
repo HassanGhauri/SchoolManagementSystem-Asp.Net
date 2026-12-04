@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "dTAzZdSoklM=",
+  "dgSpecHash": "d8MzeUtfBvE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
+  "projectFilePath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagmentsystem\\SchoolManagementSystem-Asp.Net\\SchoolManagementSystem.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Hassan\\.nuget\\packages\\dotnetenv\\3.2.0\\dotnetenv.3.2.0.nupkg.sha512",
     "C:\\Users\\Hassan\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
@@ -39,5 +39,18 @@
     "C:\\Users\\Hassan\\.nuget\\packages\\system.composition.typedparts\\6.0.0\\system.composition.typedparts.6.0.0.nupkg.sha512",
     "C:\\Users\\Hassan\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.0.1\\system.identitymodel.tokens.jwt.8.0.1.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'MySqlConnector' 2.3.5 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-473q-m89c-ghf8",
+      "projectPath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagmentsystem\\SchoolManagementSystem-Asp.Net\\SchoolManagementSystem.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagmentsystem\\SchoolManagementSystem-Asp.Net\\SchoolManagementSystem.Api.csproj",
+      "libraryId": "MySqlConnector",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

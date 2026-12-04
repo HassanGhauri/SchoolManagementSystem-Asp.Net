@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "DotNetEnv/3.2.0": {
@@ -1729,11 +1729,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
+      "projectUniqueName": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagmentsystem\\SchoolManagementSystem-Asp.Net\\SchoolManagementSystem.Api.csproj",
       "projectName": "SchoolManagementSystem.Api",
-      "projectPath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api.csproj",
+      "projectPath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagmentsystem\\SchoolManagementSystem-Asp.Net\\SchoolManagementSystem.Api.csproj",
       "packagesPath": "C:\\Users\\Hassan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagementsystem\\SchoolManagementSystem.Api\\SchoolManagementSystem.Api\\obj\\",
+      "outputPath": "C:\\Users\\Hassan\\Desktop\\Projects\\schoolmanagmentsystem\\SchoolManagementSystem-Asp.Net\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Hassan\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -1746,6 +1746,7 @@
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {}
         }
@@ -1760,10 +1761,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
           "DotNetEnv": {
@@ -1812,7 +1814,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -2229,5 +2231,17 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'MySqlConnector' 2.3.5 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-473q-m89c-ghf8",
+      "libraryId": "MySqlConnector",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }
