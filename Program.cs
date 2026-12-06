@@ -29,7 +29,9 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowFrontend",
         policy =>
         {
-            policy.WithOrigins("http://localhost:4200")
+            policy.WithOrigins(
+                    "http://localhost:4200",
+                    "https://school-managment-system-sms123.netlify.app")
                   .AllowAnyHeader()
                   .AllowAnyMethod();
         });
